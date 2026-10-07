@@ -1,0 +1,35 @@
+Categories:
+  - Video
+  - Internet
+License: GPL-3.0-or-later
+AuthorName: mittwerk
+SourceCode: https://github.com/mittwerk/Cathode
+IssueTracker: https://github.com/mittwerk/Cathode/issues
+
+AutoName: Cathode
+Summary: Decentralized, private PeerTube client with built-in Tor
+Description: |-
+  Cathode is a lightweight, privacy-focused, and decentralized client for PeerTube,
+  built without proprietary dependencies.
+
+  * Built-in Tor routing for anonymous browsing and streaming
+  * Decentralized Fediverse support
+  * Warm vacuum-tube cathode aesthetics with animated navigation
+  * Full background playback, playlists, subscriptions, and history
+  * 100% Free & Open Source
+
+RepoType: git
+Repo: https://github.com/mittwerk/Cathode.git
+
+Builds:
+  - versionName: '1.0'
+    versionCode: 1
+    commit: v1.0.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '1.0'
+CurrentVersionCode: 1

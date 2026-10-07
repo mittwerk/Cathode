@@ -1,0 +1,8 @@
+Cathode is a lightweight, privacy-focused, and decentralized client for PeerTube, built without proprietary dependencies.
+
+Key Features:
+• Built-in Tor routing: Stream videos and browse channels with maximum anonymity via the integrated Tor network.
+• Decentralized Fediverse: Connect to any PeerTube instance, explore trending federated content, or log in to your own account.
+• Smooth & Modern Interface: Warm vacuum-tube cathode aesthetics (#FF8533), parabolic jumping animations, wave scrubbers, and glassmorphic controls.
+• Complete Media Experience: Full playback control, background audio playback, playlists, subscriptions, and comment sections.
+• 100% Free & Open Source: No Google Play Services, no analytics, no ads, and no trackers.
