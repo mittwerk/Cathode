@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cathode</string>
+    <string name="nav_home">Home</string>
+    <string name="error_server">Server error: %1$d</string>
+    <string name="error_parsing_json">JSON parsing error</string>
+    <string name="error_connection_proxy">Connection error (proxy not ready?)</string>
+    <string name="error_saving_tor_settings">Failed to save Tor settings</string>
+    <string name="error_reading_preferences">Error reading preferences</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="error_network">Network error</string>
+    <string name="error_timeout">Request timed out</string>
+    <string name="error_rate_limit">Too many requests. Please try again later.</string>
+    <string name="error_video_unavailable_empty_url">Video is unavailable for playback (empty URL)</string>
+    <string name="error_failed_to_load_video">Failed to load video</string>
+    <string name="error_generic">Error: %1$s</string>
+    <string name="error_validation">Validation error: %1$s</string>
+
+    <string name="action_retry">Retry</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_back">Back</string>
+    <string name="action_search">Search</string>
+
+    <string name="search_hint">Search videos…</string>
+    <string name="search_no_results">No results found</string>
+    <string name="search_enter_query">Enter search query</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_use_tor_title">Use Tor</string>
+    <string name="settings_use_tor_summary">Route all traffic through the local Tor network.</string>
+    <string name="settings_tor_restart_required">Tor settings applied</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_summary">Choose application language</string>
+
+    <string name="settings_background_playback_title">Background Playback</string>
+    <string name="settings_background_playback_summary">Continue playback when screen is locked or another app is open</string>
+
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_summary">Select application theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+
+    <string name="tor_status_disabled">Tor is disabled</string>
+    <string name="tor_status_connecting">Connecting to Tor network…</string>
+    <string name="tor_status_connected">Connected to Tor network</string>
+    <string name="tor_status_failed">Failed to connect to Tor</string>
+    <string name="tor_status_awaiting_ip">Waiting for IP address and country flag…</string>
+    <string name="tor_retry_check">Retry</string>
+    <string name="tor_ip_check_failed">Failed to resolve IP address</string>
+
+    <string name="init_checking_server">Checking server connection…</string>
+    <string name="init_server_unreachable">Server unreachable. Check your connection.</string>
+
+    <string name="video_views_count">%1$s views</string>
+    <string name="video_views_and_date">%1$s views • %2$s</string>
+    <string name="video_no_description">No description</string>
+    <string name="video_quality_title">Video quality</string>
+    <string name="video_quality_button">Quality</string>
+
+    <string name="unknown">Unknown</string>
+    <string name="unknown_error">Unknown error</string>
+
+    <string name="setup_welcome_title">Welcome to Cathode</string>
+    <string name="setup_welcome_description">Please enter the URL of the PeerTube instance you want to connect to.</string>
+    <string name="setup_instance_url_label">Instance URL</string>
+    <string name="setup_instance_url_error">Please enter a valid URL.</string>
+    <string name="setup_save_button">Continue</string>
+    <string name="settings_instance_url_title">PeerTube Instance</string>
+    <string name="settings_instance_url_summary">Change the connected PeerTube server URL</string>
+
+    <!-- Search -->
+    <string name="search_sort_title">Sort</string>
+    <string name="search_sort_relevance">Relevance</string>
+    <string name="search_sort_date">Newest</string>
+    <string name="search_sort_views">Views</string>
+    <string name="search_scope_title">Search scope</string>
+    <string name="search_scope_local">This server only</string>
+    <string name="search_scope_federated">Everywhere (Federation)</string>
+
+    <!-- Comments & Recommendations -->
+    <string name="comments_title">Comments</string>
+    <string name="comments_empty">No comments yet</string>
+    <string name="recommendations_title">Recommendations</string>
+
+    <!-- Playlists -->
+    <string name="playlists_title">Playlists</string>
+    <string name="playlists_create">Create Playlist</string>
+    <string name="playlists_create_title">Create Playlist</string>
+    <string name="playlists_create_name_label">Playlist Name</string>
+    <string name="playlists_create_desc_label">Description (optional)</string>
+    <string name="playlists_empty">No playlists found</string>
+    <string name="playlists_sort_by">Sort by: %1$s</string>
+    <string name="playlists_sort">Sort</string>
+    <string name="playlists_sort_title_asc">Title (A-Z)</string>
+    <string name="playlists_sort_title_desc">Title (Z-A)</string>
+    <string name="playlists_sort_videos_desc">Most Videos</string>
+    <string name="playlists_sort_videos_asc">Least Videos</string>
+    <string name="playlists_search_hint">Search playlists…</string>
+    <string name="playlists_delete_title">Delete Playlist</string>
+    <string name="playlists_delete_message">Are you sure you want to delete \"%1$s\"?</string>
+    <string name="playlists_remove_video_title">Remove from playlist</string>
+    <string name="playlists_remove_video_message">Remove \"%1$s\" from this playlist?</string>
+    <string name="playlists_no_videos">No videos in this playlist yet</string>
+    <string name="playlists_no_matching_videos">No matching videos found</string>
+    <string name="playlists_added">Added to playlist</string>
+    <string name="playlists_removed">Removed from playlist</string>
+    <string name="playlists_add_failed">Failed to add video</string>
+    <string name="playlists_remove_failed">Failed to remove video</string>
+    <string name="playlists_create_failed">Failed to create playlist</string>
+    <string name="playlists_add_to_playlist">Add to Playlist</string>
+    <string name="playlists_loading">Loading…</string>
+    <string name="playlists_play_all">Play All</string>
+
+    <!-- General Actions -->
+    <string name="action_create">Create</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_more_options">More options</string>
+    <string name="action_close_options">Close actions</string>
+    <string name="action_expand">Expand</string>
+    <string name="action_collapse">Collapse</string>
+    <string name="action_show_password">Show password</string>
+    <string name="action_hide_password">Hide password</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Tor -->
+    <string name="tor_proxy_failed_toast">Tor proxy failed and was disabled</string>
+
+    <!-- Playback -->
+    <string name="video_playback_finished">Video finished playing</string>
+    <string name="playlist_add">Save to playlist</string>
+    <string name="playlist_watch_later">Watch Later</string>
+    <string name="playlists_video_count">Videos: %1$d</string>
+    <string name="playlists_no_matching_playlists">No matching playlists found</string>
+    <string name="search_filters">Filters</string>
+    <string name="error_loading_comments">Failed to load comments</string>
+    <string name="error_loading_more">Failed to load more videos</string>
+    <string name="action_save_to_watch_later">Save to Watch Later</string>
+    <string name="action_save_to_playlist">Save to playlist</string>
+    <string name="action_share">Share</string>
+    <string name="saved_to_watch_later">Saved to Watch Later</string>
+    <string name="resume_playback_prompt">Resume from %1$s?</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_start_over">Start over</string>
+    <string name="playback_speed">Playback speed</string>
+    <string name="playback_speed_normal">Normal</string>
+
+    <!-- Quality & Gestures -->
+    <string name="quality_title">Quality</string>
+    <string name="quality_auto">Auto</string>
+    <string name="brightness">Brightness</string>
+    <string name="volume">Volume</string>
+
+    <!-- Watch History -->
+    <string name="watch_history_title">Watch History</string>
+    <string name="watch_history_empty">No watch history yet</string>
+    <string name="watch_history_search_hint">Search watch history…</string>
+    <string name="watch_history_clear_title">Clear Watch History</string>
+    <string name="watch_history_clear_message">Are you sure you want to clear all watch history?</string>
+    <string name="watch_history_cleared">Watch history cleared</string>
+    <string name="watch_history_item_removed">Removed from history</string>
+    <string name="watch_history_remove_item">Remove from watch history</string>
+    <string name="watch_history_no_results">No results matching \"%1$s\"</string>
+    <string name="action_clear_all">Clear all</string>
+    <string name="playback_queue_title">Playback Queue</string>
+    <string name="playback_queue_position">%1$d of %2$d</string>
+    <string name="playback_now_playing">Now Playing</string>
+    <string name="action_previous_video">Previous video</string>
+    <string name="action_next_video">Next video</string>
+    <string name="playback_queue_empty">Queue is empty</string>
+
+    <!-- Ratings -->
+    <string name="video_like">Like</string>
+    <string name="video_dislike">Dislike</string>
+    <string name="video_liked">Liked</string>
+    <string name="video_disliked">Disliked</string>
+    <string name="video_rating_removed">Rating removed</string>
+    <string name="video_rate_auth_required">Please sign in to like or dislike videos</string>
+
+    <!-- Comments -->
+    <string name="comment_input_hint">Add a comment…</string>
+    <string name="comment_reply_hint">Write a reply…</string>
+    <string name="comment_reply">Reply</string>
+    <string name="comment_replying_to">Replying to %1$s</string>
+    <string name="comment_reply_cancel">Cancel reply</string>
+    <string name="comment_reply_success">Reply posted</string>
+    <string name="comment_send">Send</string>
+    <string name="comment_auth_required">Please sign in to post comments</string>
+    <string name="comment_success">Comment posted</string>
+    <string name="comment_empty_error">Comment cannot be empty</string>
+    <string name="comment_delete">Delete comment</string>
+    <string name="comment_delete_title">Delete comment</string>
+    <string name="comment_delete_confirmation">Are you sure you want to delete this comment?</string>
+    <string name="comment_delete_confirm">Delete</string>
+    <string name="comment_deleted_success">Comment deleted</string>
+    <string name="comment_deleted_placeholder">[Comment deleted]</string>
+    <string name="settings_token_title">User API Token</string>
+    <string name="settings_token_summary">OAuth Bearer token for commenting and user actions</string>
+    <string name="settings_token_set">Token configured</string>
+    <string name="settings_token_not_set">Not configured</string>
+    <string name="settings_token_dialog_title">User API Token</string>
+    <string name="settings_token_dialog_hint">Enter Bearer token…</string>
+    <string name="settings_token_saved">Token saved</string>
+    <string name="settings_token_removed">Token removed</string>
+    <string name="settings_token_remove">Remove</string>
+
+    <!-- Login & Account -->
+    <string name="login_title">Sign In</string>
+    <string name="login_instance_label">PeerTube Instance</string>
+    <string name="login_username_label">Username or Email</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_button">Sign In</string>
+    <string name="login_manual_token_toggle">Enter Bearer token manually</string>
+    <string name="login_credentials_toggle">Sign in with credentials</string>
+    <string name="login_token_hint">Paste Bearer token here…</string>
+    <string name="login_success">Signed in successfully</string>
+    <string name="login_failed">Sign in failed</string>
+    <string name="login_empty_fields">Username and password cannot be empty</string>
+    <string name="login_two_factor_required">Two-factor authentication code required</string>
+    <string name="login_two_factor_label">2FA / OTP Code</string>
+    <string name="login_two_factor_hint">Enter 6-digit code…</string>
+    <string name="login_two_factor_button">Sign In with 2FA</string>
+    <string name="settings_account_title">User Account</string>
+    <string name="settings_account_logged_in">Signed in</string>
+    <string name="settings_account_not_logged_in">Sign in to leave comments and interact</string>
+    <string name="settings_account_logout">Sign Out</string>
+    <string name="settings_account_logout_confirm">Are you sure you want to sign out?</string>
+    <!-- Channel & Subscriptions -->
+    <string name="channel_title">Channel</string>
+    <plurals name="channel_subscribers">
+        <item quantity="one">%1$d subscriber</item>
+        <item quantity="other">%1$d subscribers</item>
+    </plurals>
+    <string name="channel_subscribe">Subscribe</string>
+    <string name="channel_subscribed">Subscribed</string>
+    <string name="channel_unsubscribe">Unsubscribe</string>
+    <string name="channel_videos">Videos</string>
+    <string name="channel_about">About</string>
+    <string name="channel_empty_videos">No videos on this channel yet</string>
+    <string name="channel_subscribed_success">Subscribed to channel</string>
+    <string name="channel_unsubscribed_success">Unsubscribed from channel</string>
+    <string name="channel_load_error">Failed to load channel details</string>
+    <string name="subscriptions_title">Subscriptions</string>
+    <string name="subscriptions_empty_title">No subscriptions yet</string>
+    <string name="subscriptions_empty_desc">Subscribe to channels to see their latest videos here</string>
+    <string name="subscriptions_explore_videos">Explore trending</string>
+    <string name="subscriptions_sync">Sync subscriptions</string>
+    <string name="subscriptions_sync_success">Subscriptions synchronized</string>
+    <string name="subscriptions_all_channels">All</string>
+    <plurals name="subscriptions_count">
+        <item quantity="one">%1$d subscription</item>
+        <item quantity="other">%1$d subscriptions</item>
+    </plurals>
+    <string name="subscriptions_empty_feed">No new videos from subscribed channels</string>
+    <string name="tor_protected">Tor On</string>
+    <string name="tor_direct">Direct</string>
+    <string name="playlists_create_first_hint">Create your first playlist to organize favorite videos</string>
+    <string name="videolist_empty_title">No videos found</string>
+    <string name="videolist_empty_subtitle">Pull down to refresh or check your instance settings</string>
+</resources>

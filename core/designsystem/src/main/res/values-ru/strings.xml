@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cathode</string>
+    <string name="nav_home">Главная</string>
+    <string name="error_server">Ошибка сервера: %1$d</string>
+    <string name="error_parsing_json">Ошибка парсинга JSON</string>
+    <string name="error_connection_proxy">Ошибка подключения (прокси не готов?)</string>
+    <string name="error_saving_tor_settings">Не удалось сохранить настройки Tor</string>
+    <string name="error_reading_preferences">Ошибка чтения настроек</string>
+    <string name="error_unknown">Неизвестная ошибка</string>
+    <string name="error_network">Ошибка сети</string>
+    <string name="error_timeout">Превышено время ожидания ответа</string>
+    <string name="error_rate_limit">Слишком много запросов. Попробуйте позже.</string>
+    <string name="error_video_unavailable_empty_url">Видео недоступно для воспроизведения (пустой URL)</string>
+    <string name="error_failed_to_load_video">Не удалось загрузить видео</string>
+    <string name="error_generic">Ошибка: %1$s</string>
+    <string name="error_validation">Ошибка валидации: %1$s</string>
+
+    <string name="action_retry">Повторить</string>
+    <string name="action_clear">Очистить</string>
+    <string name="action_back">Назад</string>
+    <string name="action_search">Поиск</string>
+
+    <string name="search_hint">Поиск видео…</string>
+    <string name="search_no_results">Ничего не найдено</string>
+    <string name="search_enter_query">Введите поисковый запрос</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_use_tor_title">Использовать Tor</string>
+    <string name="settings_use_tor_summary">Маршрутизировать весь трафик через локальную сеть Tor.</string>
+    <string name="settings_tor_restart_required">Настройки Tor применены</string>
+    <string name="settings_language_title">Язык</string>
+    <string name="settings_language_summary">Выберите язык приложения</string>
+
+    <string name="settings_background_playback_title">Фоновое воспроизведение</string>
+    <string name="settings_background_playback_summary">Продолжать воспроизведение при блокировке экрана или открытии других приложений</string>
+
+    <string name="settings_theme_title">Тема оформления</string>
+    <string name="settings_theme_summary">Выберите тему приложения</string>
+    <string name="settings_theme_system">Системная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+
+    <string name="tor_status_disabled">Tor отключен</string>
+    <string name="tor_status_connecting">Подключение к сети Tor…</string>
+    <string name="tor_status_connected">Подключено к сети Tor</string>
+    <string name="tor_status_failed">Не удалось подключиться к Tor</string>
+    <string name="tor_status_awaiting_ip">Ожидание IP-адреса и флага страны…</string>
+    <string name="tor_retry_check">Повторить</string>
+    <string name="tor_ip_check_failed">Не удалось получить IP-адрес</string>
+
+    <string name="init_checking_server">Подключение к серверу…</string>
+    <string name="init_server_unreachable">Сервер недоступен. Проверьте подключение.</string>
+
+    <string name="video_views_count">%1$s просмотров</string>
+    <string name="video_views_and_date">%1$s просмотров • %2$s</string>
+    <string name="video_no_description">Нет описания</string>
+    <string name="video_quality_title">Качество видео</string>
+    <string name="video_quality_button">Качество</string>
+
+    <string name="unknown">Неизвестно</string>
+    <string name="unknown_error">Неизвестная ошибка</string>
+
+    <string name="setup_welcome_title">Добро пожаловать в Cathode</string>
+    <string name="setup_welcome_description">Пожалуйста, введите URL инстанса PeerTube, к которому вы хотите подключиться.</string>
+    <string name="setup_instance_url_label">URL инстанса</string>
+    <string name="setup_instance_url_error">Пожалуйста, введите действительный URL.</string>
+    <string name="setup_save_button">Продолжить</string>
+    <string name="settings_instance_url_title">Инстанс PeerTube</string>
+    <string name="settings_instance_url_summary">Изменить URL сервера PeerTube</string>
+
+    <!-- Search -->
+    <string name="search_sort_title">Сортировка</string>
+    <string name="search_sort_relevance">По релевантности</string>
+    <string name="search_sort_date">Сначала новые</string>
+    <string name="search_sort_views">По просмотрам</string>
+    <string name="search_scope_title">Область поиска</string>
+    <string name="search_scope_local">Только этот сервер</string>
+    <string name="search_scope_federated">Везде (Федерация)</string>
+
+    <!-- Comments & Recommendations -->
+    <string name="comments_title">Комментарии</string>
+    <string name="comments_empty">Пока нет комментариев</string>
+    <string name="recommendations_title">Рекомендации</string>
+
+    <!-- Playlists -->
+    <string name="playlists_title">Плейлисты</string>
+    <string name="playlists_create">Создать плейлист</string>
+    <string name="playlists_create_title">Создать плейлист</string>
+    <string name="playlists_create_name_label">Название плейлиста</string>
+    <string name="playlists_create_desc_label">Описание (необязательно)</string>
+    <string name="playlists_empty">Плейлисты не найдены</string>
+    <string name="playlists_sort_by">Сортировка: %1$s</string>
+    <string name="playlists_sort">Сортировка</string>
+    <string name="playlists_sort_title_asc">По названию (А-Я)</string>
+    <string name="playlists_sort_title_desc">По названию (Я-А)</string>
+    <string name="playlists_sort_videos_desc">Больше видео</string>
+    <string name="playlists_sort_videos_asc">Меньше видео</string>
+    <string name="playlists_search_hint">Поиск плейлистов…</string>
+    <string name="playlists_delete_title">Удалить плейлист</string>
+    <string name="playlists_delete_message">Вы уверены, что хотите удалить «%1$s»?</string>
+    <string name="playlists_remove_video_title">Удалить из плейлиста</string>
+    <string name="playlists_remove_video_message">Удалить «%1$s» из этого плейлиста?</string>
+    <string name="playlists_no_videos">В этом плейлисте пока нет видео</string>
+    <string name="playlists_no_matching_videos">Подходящих видео не найдено</string>
+    <string name="playlists_added">Добавлено в плейлист</string>
+    <string name="playlists_removed">Удалено из плейлиста</string>
+    <string name="playlists_add_failed">Не удалось добавить видео</string>
+    <string name="playlists_remove_failed">Не удалось удалить видео</string>
+    <string name="playlists_create_failed">Не удалось создать плейлист</string>
+    <string name="playlists_add_to_playlist">Добавить в плейлист</string>
+    <string name="playlists_loading">Загрузка…</string>
+    <string name="playlists_play_all">Воспроизвести всё</string>
+
+    <!-- General Actions -->
+    <string name="action_create">Создать</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_remove">Удалить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_more_options">Дополнительные действия</string>
+    <string name="action_close_options">Закрыть действия</string>
+    <string name="action_expand">Развернуть</string>
+    <string name="action_collapse">Свернуть</string>
+    <string name="action_show_password">Показать пароль</string>
+    <string name="action_hide_password">Скрыть пароль</string>
+    <string name="action_ok">ОК</string>
+
+    <!-- Tor -->
+    <string name="tor_proxy_failed_toast">Прокси Tor дал сбой и был отключен</string>
+
+    <!-- Playback -->
+    <string name="video_playback_finished">Видео завершено</string>
+    <string name="playlist_add">Сохранить в плейлист</string>
+    <string name="playlist_watch_later">Смотреть позже</string>
+    <string name="playlists_video_count">Видео: %1$d</string>
+    <string name="playlists_no_matching_playlists">Подходящих плейлистов не найдено</string>
+    <string name="search_filters">Фильтры</string>
+    <string name="error_loading_comments">Не удалось загрузить комментарии</string>
+    <string name="error_loading_more">Не удалось загрузить больше видео</string>
+    <string name="action_save_to_watch_later">Сохранить в «Смотреть позже»</string>
+    <string name="action_save_to_playlist">Сохранить в плейлист</string>
+    <string name="action_share">Поделиться</string>
+    <string name="saved_to_watch_later">Сохранено в «Смотреть позже»</string>
+    <string name="resume_playback_prompt">Продолжить с %1$s?</string>
+    <string name="action_resume">Продолжить</string>
+    <string name="action_start_over">С начала</string>
+    <string name="playback_speed">Скорость воспроизведения</string>
+    <string name="playback_speed_normal">Обычная</string>
+
+    <!-- Quality & Gestures -->
+    <string name="quality_title">Качество</string>
+    <string name="quality_auto">Авто</string>
+    <string name="brightness">Яркость</string>
+    <string name="volume">Громкость</string>
+
+    <!-- Watch History -->
+    <string name="watch_history_title">История просмотров</string>
+    <string name="watch_history_empty">История просмотров пуста</string>
+    <string name="watch_history_search_hint">Поиск по истории…</string>
+    <string name="watch_history_clear_title">Очистить историю</string>
+    <string name="watch_history_clear_message">Вы уверены, что хотите удалить всю историю просмотров?</string>
+    <string name="watch_history_cleared">История просмотров очищена</string>
+    <string name="watch_history_item_removed">Удалено из истории</string>
+    <string name="watch_history_remove_item">Удалить из истории просмотра</string>
+    <string name="watch_history_no_results">Ничего не найдено по запросу «%1$s»</string>
+    <string name="action_clear_all">Очистить все</string>
+    <string name="playback_queue_title">Очередь воспроизведения</string>
+    <string name="playback_queue_position">%1$d из %2$d</string>
+    <string name="playback_now_playing">Сейчас играет</string>
+    <string name="action_previous_video">Предыдущее видео</string>
+    <string name="action_next_video">Следующее видео</string>
+    <string name="playback_queue_empty">Очередь пуста</string>
+
+    <!-- Ratings -->
+    <string name="video_like">Нравится</string>
+    <string name="video_dislike">Не нравится</string>
+    <string name="video_liked">Оценка поставлена</string>
+    <string name="video_disliked">Оценка «Не нравится» поставлена</string>
+    <string name="video_rating_removed">Оценка удалена</string>
+    <string name="video_rate_auth_required">Войдите в аккаунт, чтобы оценивать видео</string>
+
+    <!-- Comments -->
+    <string name="comment_input_hint">Оставить комментарий…</string>
+    <string name="comment_reply_hint">Написать ответ…</string>
+    <string name="comment_reply">Ответить</string>
+    <string name="comment_replying_to">Ответ для %1$s</string>
+    <string name="comment_reply_cancel">Отменить ответ</string>
+    <string name="comment_reply_success">Ответ опубликован</string>
+    <string name="comment_send">Отправить</string>
+    <string name="comment_auth_required">Войдите в аккаунт, чтобы оставлять комментарии</string>
+    <string name="comment_success">Комментарий опубликован</string>
+    <string name="comment_empty_error">Комментарий не может быть пустым</string>
+    <string name="comment_delete">Удалить комментарий</string>
+    <string name="comment_delete_title">Удаление комментария</string>
+    <string name="comment_delete_confirmation">Вы уверены, что хотите удалить этот комментарий?</string>
+    <string name="comment_delete_confirm">Удалить</string>
+    <string name="comment_deleted_success">Комментарий удален</string>
+    <string name="comment_deleted_placeholder">[Комментарий удален]</string>
+    <string name="settings_token_title">API токен пользователя</string>
+    <string name="settings_token_summary">OAuth Bearer токен для публикации комментариев и действий аккаунта</string>
+    <string name="settings_token_set">Токен настроен</string>
+    <string name="settings_token_not_set">Не настроен</string>
+    <string name="settings_token_dialog_title">API токен пользователя</string>
+    <string name="settings_token_dialog_hint">Введите Bearer токен…</string>
+    <string name="settings_token_saved">Токен сохранён</string>
+    <string name="settings_token_removed">Токен удалён</string>
+    <string name="settings_token_remove">Удалить</string>
+
+    <!-- Login & Account -->
+    <string name="login_title">Вход в аккаунт</string>
+    <string name="login_instance_label">Инстанс PeerTube</string>
+    <string name="login_username_label">Логин или Email</string>
+    <string name="login_password_label">Пароль</string>
+    <string name="login_button">Войти</string>
+    <string name="login_manual_token_toggle">Ввести Bearer токен вручную</string>
+    <string name="login_credentials_toggle">Войти по логину и паролю</string>
+    <string name="login_token_hint">Вставьте Bearer токен сюда…</string>
+    <string name="login_success">Вход выполнен успешно</string>
+    <string name="login_failed">Ошибка авторизации</string>
+    <string name="login_empty_fields">Логин и пароль не могут быть пустыми</string>
+    <string name="login_two_factor_required">Требуется код двухфакторной аутентификации</string>
+    <string name="login_two_factor_label">Код 2FA / OTP</string>
+    <string name="login_two_factor_hint">Введите 6-значный код…</string>
+    <string name="login_two_factor_button">Войти с 2FA</string>
+    <string name="settings_account_title">Учетная запись</string>
+    <string name="settings_account_logged_in">Выполнен вход</string>
+    <string name="settings_account_not_logged_in">Войти для отправки комментариев</string>
+    <string name="settings_account_logout">Выйти</string>
+    <string name="settings_account_logout_confirm">Вы действительно хотите выйти из аккаунта?</string>
+    <!-- Channel & Subscriptions -->
+    <string name="channel_title">Канал</string>
+    <plurals name="channel_subscribers">
+        <item quantity="one">%1$d подписчик</item>
+        <item quantity="few">%1$d подписчика</item>
+        <item quantity="many">%1$d подписчиков</item>
+        <item quantity="other">%1$d подписчиков</item>
+    </plurals>
+    <string name="channel_subscribe">Подписаться</string>
+    <string name="channel_subscribed">Вы подписаны</string>
+    <string name="channel_unsubscribe">Отписаться</string>
+    <string name="channel_videos">Видео</string>
+    <string name="channel_about">О канале</string>
+    <string name="channel_empty_videos">На этом канале пока нет видео</string>
+    <string name="channel_subscribed_success">Вы подписались на канал</string>
+    <string name="channel_unsubscribed_success">Вы отписались от канала</string>
+    <string name="channel_load_error">Не удалось загрузить данные канала</string>
+    <string name="subscriptions_title">Подписки</string>
+    <string name="subscriptions_empty_title">Пока нет подписок</string>
+    <string name="subscriptions_empty_desc">Подписывайтесь на каналы, чтобы следить за их новыми видео</string>
+    <string name="subscriptions_explore_videos">Смотреть тренды</string>
+    <string name="subscriptions_sync">Синхронизировать подписки</string>
+    <string name="subscriptions_sync_success">Подписки синхронизированы</string>
+    <string name="subscriptions_all_channels">Все</string>
+    <plurals name="subscriptions_count">
+        <item quantity="one">%1$d подписка</item>
+        <item quantity="few">%1$d подписки</item>
+        <item quantity="many">%1$d подписок</item>
+        <item quantity="other">%1$d подписок</item>
+    </plurals>
+    <string name="subscriptions_empty_feed">Нет новых видео из ваших подписок</string>
+    <string name="tor_protected">Tor Вкл</string>
+    <string name="tor_direct">Напрямую</string>
+    <string name="playlists_create_first_hint">Создайте свой первый плейлист, чтобы сохранять любимые видео</string>
+    <string name="videolist_empty_title">Видео пока нет</string>
+    <string name="videolist_empty_subtitle">Потяните вниз для обновления или проверьте настройки инстанса</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2026 mittwerk
+  ~
+  ~ This program is free software: you can redistribute it and/or modify it under
+  ~ the terms of the GNU General Public License as published by the Free Software Foundation,
+  ~ either version 3 of the License, or (at your option) any later version.
+  -->
+
+<full-backup-content>
+    <!-- Exclude user token and session preferences from cloud backup -->
+    <exclude domain="file" path="datastore" />
+    <!-- Exclude local database -->
+    <exclude domain="database" path="." />
+    <!-- Exclude Tor runtime data/keys -->
+    <exclude domain="root" path="app_TorService" />
+    <!-- Exclude shared preferences -->
+    <exclude domain="sharedpref" path="." />
+</full-backup-content>
